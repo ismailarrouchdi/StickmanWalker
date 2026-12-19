@@ -60,15 +60,6 @@ namespace Stickman.EditorTools
                               : "Demo scene built without a model.", "OK");
         }
 
-        // Used the first time the project is opened.
-        internal static void BuildDefaultScenes()
-        {
-            if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-            BuildScene(false, null);
-            Object model = AssetDatabase.LoadMainAssetAtPath(DefaultModelPath);
-            if (model != null) BuildScene(true, model);
-        }
-
         [MenuItem("Tools/Stickman/Assign Selected .onnx Model to Agents in Open Scene", priority = 20)]
         public static void AssignSelectedModel()
         {
