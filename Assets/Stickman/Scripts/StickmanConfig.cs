@@ -236,8 +236,6 @@ namespace Stickman
         public void ApplyGlobalPhysics()
         {
             Time.fixedDeltaTime = fixedTimestep;
-            Physics.defaultSolverIterations = solverIterations;
-            Physics.defaultSolverVelocityIterations = solverVelocityIterations;
         }
 
         public static PhysicsMaterial CreatePhysicsMaterial(string name, float friction)
